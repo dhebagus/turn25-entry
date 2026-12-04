@@ -5,7 +5,7 @@ import { join } from 'node:path';
 // One concrete, checkable flip: five $5 thrift-store board games,
 // listed at $15 the same morning, cut to $10 on day 5 if unsold.
 const text =
-  'Buy five $5 thrift-store board games, photograph and list each at $15 on Marketplace the same morning; cut any unsold to $10 on day 5 — $25 becomes $50–$75 by day 7.';
+  'Buy five complete $5 thrift-store board games, photograph and list each at $15 on Facebook Marketplace the same morning; cut any unsold to $10 on day 5 — $25 becomes $50–$75 by day 7.';
 
 const out = process.env.MAKEFUN_OUTPUT_DIR || '/output';
 mkdirSync(out, { recursive: true });
